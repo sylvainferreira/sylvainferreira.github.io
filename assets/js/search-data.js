@@ -14,50 +14,50 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-à-propos",
-    title: "à propos",
+    id: "nav-sobre",
+    title: "sobre",
     section: "menu de navigation",
     handler: () => {
       window.location.href = "/";
     },
   },{id: "nav-blog",
           title: "blog",
-          description: "actualités et réflexions",
+          description: "um tema simples para acadêmicos",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-publications",
-          title: "publications",
-          description: "publications par ordre chronologique inverse.",
+        },{id: "nav-publicações",
+          title: "publicações",
+          description: "publicações por categoria em ordem cronológica reversa. gerado pelo jekyll-scholar.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-projets",
-          title: "projets",
-          description: "Une collection de projets.",
+        },{id: "nav-projetos",
+          title: "projetos",
+          description: "Uma crescente coleção de seus projetos interessantes.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-dépôts",
-          title: "dépôts",
-          description: "Mes projets et dépôts GitHub.",
+        },{id: "nav-repositórios",
+          title: "repositórios",
+          description: "Edite o `_data/repositories.yml` e mude as listas `github_users` e `github_repos` para incluir seu próprio perfil do GitHub e repositórios.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/repositories/";
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "Mon curriculum vitae.",
+          description: "Esta é uma descrição da página. Você pode modificá-la em &#39;_pages/cv.md&#39;. Também pode alterar ou remover o botão no topo de download de pdf.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-enseignement",
-          title: "enseignement",
-          description: "Enseignements à l&#39;Université Clermont Auvergne.",
+        },{id: "nav-ensino",
+          title: "ensino",
+          description: "Materiais de cursos que você ministrou. Substitua esse texto com sua descrição.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/teaching/";
@@ -69,8 +69,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/people/";
           },
-        },{id: "dropdown-bibliothèque",
-              title: "bibliothèque",
+        },{id: "dropdown-estante-de-livros",
+              title: "estante de livros",
               description: "",
               section: "déroulant",
               handler: () => {
@@ -83,8 +83,8 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "dropdown-estante-de-livros",
-              title: "estante de livros",
+            },{id: "dropdown-bibliothèque",
+              title: "bibliothèque",
               description: "",
               section: "déroulant",
               handler: () => {

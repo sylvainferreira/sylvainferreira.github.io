@@ -69,8 +69,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/en-us/people/";
           },
-        },{id: "dropdown-bookshelf",
-              title: "bookshelf",
+        },{id: "dropdown-estante-de-livros",
+              title: "estante de livros",
               description: "",
               section: "Dropdown",
               handler: () => {
@@ -83,8 +83,8 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/en-us/blog/";
               },
-            },{id: "dropdown-estante-de-livros",
-              title: "estante de livros",
+            },{id: "dropdown-bookshelf",
+              title: "bookshelf",
               description: "",
               section: "Dropdown",
               handler: () => {
