@@ -1,101 +1,215 @@
-- title: Information Générales
+- title: Informations générales
   type: map
   contents:
-    - name: Nom complet
-      value: Albert Einstein
-    - name: Date de naissance
-      value: 14 mars 1879
-    - name: Langues
-      value: Anglais, Allemand
-
-- title: Éducation
+  - name: Nom complet
+    value: Sylvain Ferreira
+  - name: Poste
+    value: Attaché temporaire d'enseignement et de recherche (ATER) en psychologie sociale, Université Clermont Auvergne
+  - name: Laboratoire
+    value: LAPSCO (UMR 6024, CNRS), Clermont-Ferrand, France
+  - name: Soutenance de thèse
+    value: 25 juin 2026
+- title: Intérêts de recherche
+  type: list
+  contents:
+  - Mes recherches portent sur les mécanismes idéologiques qui légitiment les inégalités et maintiennent les systèmes hiérarchiques, avec un intérêt particulier pour l'orientation à la dominance sociale (SDO) et ses sous-dimensions (SDO-D, SDO-E). En m'appuyant sur la théorie de la dominance sociale, j'étudie comment les contextes normatifs et sociaux régulent l'expression des motivations favorisant la hiérarchie et façonnent leurs conséquences sur les attitudes intergroupes, les préjugés et le soutien à des visions du monde excluantes ou violentes, notamment la façon dont des idéologies comme la laïcité française peuvent servir d'outils de légitimation dans le contexte sociopolitique français. Plus largement, je m'intéresse à la manière dont les dispositions idéologiques individuelles interagissent avec les dynamiques sociales et politiques, y compris celles qui se déploient en ligne, pour façonner les relations intergroupes et, parfois, les processus de radicalisation.
+- title: Formation
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sous-description 1.
-            - Sous-description 2.
-    - title: Brevet fédéral d'enseignement
-      institution: Eidgenössische Technische Hochschule, Zurich, Suisse
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
-
+  - title: Doctorat en psychologie sociale
+    institution: LAPSCO (UMR CNRS 6024), Université Clermont Auvergne
+    year: 2022 - 2026
+    description:
+    - 'Directrices de thèse : Armelle Nugier et Delphine Martinot'
+    - 'Thèse : La laïcité française comme mythe légitimateur des préjugés : le rôle de l''orientation à la dominance sociale (soutenue le 25 juin 2026)'
+    - Financée par un contrat doctoral de l'École Doctorale Lettres, Langues, Sciences Humaines et Sociales (ED LLSHS)
+  - title: Master de psychologie, ingénierie des conduites cliniques et sociales
+    institution: Université Clermont Auvergne
+    year: '2022'
+    description:
+    - Double parcours (PSIFORI et Recherche), avec le titre de psychologue
+    - 'Mémoire professionnel : formation à l''utilisation d''un modèle de réussite visant à améliorer les aspirations scolaires de lycéens en situation de handicap'
+    - 'Mémoire de recherche : La nouvelle laïcité est-elle une idéologie spécifiquement associée aux préjugés envers les musulmans ?'
+  - title: Licence de psychologie
+    institution: Université Clermont Auvergne
+    year: '2020'
+    description:
+    - 'Spécialisation : psychologie clinique'
+  - title: Baccalauréat scientifique
+    institution: Lycée Notre Dame de la Providence
+    year: '2015'
 - title: Expérience
   type: time_table
   contents:
-    - title: Professeur de physique théorique
-      institution: Institut d'études avancées, Université de Princeton
-      year: 1933 - 1955
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sous-description 1.
-            - Sous-description 2.
-    - title: Professeur invité
-      institution: Institut de technologie de Californie, Pasadena, Californie, États-Unis
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
-
-    - title: Directeur
-      institution: Institut Kaiser Wilhelm de physique, Berlin, Allemagne.
-      year: 1917-1933
-
-    - title: Professeur de physique théorique
-      institution: Université Karl-Ferdinand, Prague, Tchécoslovaquie
-      year: 1911 - 1917
-      description:
-
-    - title: Professeur associé de physique théorique
-      institution: Université de Zurich, Zurich, Suisse
-      year: 1909 - 1911
-
-- title: Projets Open Source
+  - title: Séjour de recherche doctoral (In-Doc)
+    institution: Center of Social Psychology, University of Basel, Switzerland
+    year: Mai 2026
+    description:
+    - 'Encadré par Fanny Lalot. Conscience du futur et choix politique : le rôle des préférences hiérarchiques dans l''engagement collectif.'
+    - Financé par l'ADRIPS (860 €) et par l'Université Clermont Auvergne, I-SITE CAP 20-25 (1 259 €).
+  - title: Attaché temporaire d'enseignement et de recherche (ATER)
+    institution: LAPSCO (UMR CNRS 6024), Université Clermont Auvergne
+    year: Oct. 2025 - août 2027
+    description:
+    - Poste de deux ans à l'UFR de Psychologie, Sciences Sociales et Sciences de l'Éducation de l'Université Clermont Auvergne.
+  - title: Doctorant contractuel avec mission d'enseignement
+    institution: LAPSCO (UMR CNRS 6024), Université Clermont Auvergne
+    year: 2022 - 2026
+    description:
+    - Contrat doctoral de l'École Doctorale LLSHS (octobre 2022 - octobre 2025).
+  - title: Stage de recherche (227,5 heures)
+    institution: LAPSCO (UMR CNRS 6024)
+    year: Sept. 2021 - juil. 2022
+    description:
+    - Encadré par Armelle Nugier. La nouvelle laïcité est-elle une idéologie qui renforce la hiérarchie, et est-elle spécifique aux préjugés envers les musulmans ?
+  - title: Stage de terrain (297,5 heures)
+    institution: La Fabrique (school guidance and academic success)
+    year: Sept. 2021 - juil. 2022
+    description:
+    - Conception et animation d'une formation sur les modèles de réussite pour des étudiants vidéastes créant des vidéos inspirantes, destinées à améliorer la réussite scolaire d'élèves en situation de handicap.
+  - title: Mission d'évaluation
+    institution: Astu'Sciences
+    year: Juin - juil. 2021
+    description:
+    - Évaluation et analyse de l'efficacité de YesWeCode.
+    - Réduction des stéréotypes de genre à l'école.
+  - title: Assistant d'éducation en internat
+    institution: Lycée
+    year: Sept. 2020 - sept. 2022
+    description:
+    - Soutien scolaire et accompagnement des élèves.
+  - title: Assistant ingénieur de recherche
+    institution: LAPSCO (UMR CNRS 6024)
+    year: Mai 2020
+    description:
+    - Analyses statistiques préliminaires.
+    - Transcription d'entretiens.
+    - Recherche de tweets liés à la crise des Gilets jaunes, en collaboration avec Adrian Lüders.
+  - title: Stage de recherche (224 heures)
+    institution: LAPSCO (UMR CNRS 6024)
+    year: Nov. - déc. 2019 et févr. - avr. 2020
+    description:
+    - Validation française d'une échelle d'homonégativité.
+    - Participation à la conception expérimentale, création de questionnaires avec LimeSurvey, recueil et analyse des données.
+  - title: Stage d'observation en psychologie
+    institution: Les Opalines Retirement House
+    year: Mars 2019
+- title: Communications dans des congrès (avec comité de lecture)
   type: time_table
   contents:
-    - title: <a href="https://github.com/george-gca/multi-language-al-folio">multi-language-al-folio</a>
-      year: 2023-présent
-      description: Un fork du thème al-folio avec prise en charge de plusieurs langues.
-
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-présent
-      description: Un thème Jekyll magnifique, simple, propre et réactif pour les universitaires.
-
-- title: Prixs et Bourses
+  - year: '2026'
+    items:
+    - 'Ferreira, S., & Nugier, A. (16-18 juillet 2026). Orientation à la dominance sociale et préjugés : le rôle contrasté des deux formes de laïcité [Communication orale]. 16e Congrès International de Psychologie Sociale (CIPS), Aix-en-Provence, France.'
+    - 'Ferreira, S., & Nugier, A. (30 juin - 4 juillet 2026). Social Dominance Orientation and Prejudice: The Liberal and Restrictive Forms of French Laïcité as Legitimizing Myths [Blitz]. 20e General Meeting of the European Association of Social Psychology, Strasbourg, France.'
+  - year: '2025'
+    items:
+    - 'Ferreira, S., & Nugier, A. (2-4 juin 2025). Validation française de l''échelle d''orientation vers la domination sociale (SDO₇) par Ho et al. 2015 : Une approche bidimensionnelle du soutien à l''inégalité sociale [Communication orale]. Colloque Jeunes Chercheur.ses de l''ADRIPS, Besançon, France.'
+    - 'Ferreira, S., & Nugier, A. (3-6 juillet 2025). French validation of the Social Dominance Orientation Scale₇ (SDO₇) by Ho et al. 2015: A Two-Dimensional Approach to Social Inequality Support [Poster]. ISPP 2025 Annual Meeting, Prague, République tchèque.'
+  - year: '2024'
+    items:
+    - 'Ferreira, S., Nugier, A., & Martinot, D. (10-13 juillet 2024). Dominance sociale et Laïcité : Les effets du statut hiérarchique et du contexte sur les préjugés [Communication orale]. 15e Congrès International de Psychologie Sociale (CIPS), Bruxelles, Belgique.'
+  - year: '2023'
+    items:
+    - Ferreira, S., & Nugier, A. (30 juillet - 4 août 2023). The two dimensions of French secularism as legitimizing myths [Poster]. 19e General Meeting of the European Association of Social Psychology, Cracovie, Pologne.
+- title: Présentations internes (LAPSCO)
   type: time_table
   contents:
-    - year: 1921
-      items:
-        - Prix Nobel de physique
-        - Médaille Matteucci
-    - year: 2029
-      items:
-        - Médaille Max Planck
-
-- title: Intérêts académiques
+  - year: '2026'
+    items:
+    - Ferreira, S., Nugier, A., & Martinot, D. (7-9 janvier 2026). La laïcité française comme mythe légitimateur des préjugés [Communication orale]. 5e Small Winter Meeting du LAPSCO, Clermont-Ferrand, France.
+  - year: '2025'
+    items:
+    - 'Auger, V., & Ferreira, S. (2025). Science ouverte : le rêve éloigné de la réalité des chercheurs.euses ? La place des nouvelles pratiques dans notre quotidien [Communication orale]. CPAFO, Clermont-Ferrand, France.'
+    - Ferreira, S., Nugier, A., & Martinot, D. (14-16 janvier 2025). La laïcité française comme mythe légitimateur des préjugés [Communication orale]. 4e Small Meeting d'Hiver du LAPSCO, Clermont-Ferrand, France.
+  - year: '2024'
+    items:
+    - 'Ferreira, S., & Auger, V. (4-6 mai 2024). Begin''R : Une introduction au logiciel Rstudio [Communication orale]. 3e Small Meeting d''Été du LAPSCO, Laschamps, France.'
+    - 'Ferreira, S. (4-6 mai 2024). Publication de résultats nuls : Leurs avantages et le chemin vers la publication [Communication orale]. 3e Small Meeting d''Été du LAPSCO, Laschamps, France.'
+    - 'Ferreira, S. (4-6 mai 2024). Fonction Careless : Un outil de pré-traitement des données [Communication orale]. 3e Small Meeting d''Été du LAPSCO, Laschamps, France.'
+  - year: '2023'
+    items:
+    - 'Ferreira, S., Nugier, A., & Martinot, D. (7-8 février 2023). La laïcité française comme mythe légitimateur des préjugés : Une analyse des sous-dimensions de l''Orientation à la Dominance Sociale [Communication orale]. 3e Small Meeting d''Hiver du LAPSCO, Clermont-Ferrand, France.'
+    - 'Ferreira, S., & Claes, N. (2023). L''autocorrélation : une méthode potentiellement efficace pour détecter des patterns de réponses répétitifs [Communication orale]. CPAFO, Clermont-Ferrand, France.'
+  - year: '2022'
+    items:
+    - 'Ferreira, S., Nugier, A., & Martinot, D. (30-31 janvier 2022). Présentation projet de thèse : La laïcité française comme mythe légitimateur des préjugés [Communication orale]. 2e Small Meeting d''Hiver du LAPSCO, Clermont-Ferrand, France.'
+- title: Séminaire invité et vulgarisation
+  type: time_table
+  contents:
+  - year: '2026'
+    items:
+    - 'Ferreira, S. (29 mai 2026). Normes, idéologies et hiérarchies : comprendre le rôle de la laïcité française dans les attitudes intergroupes. Séminaire du Laboratoire de Psychologie Sociale (UNILaPS), Université de Lausanne, Suisse.'
+  - year: '2023'
+    items:
+    - 'Ferreira, S., & Harrington, R. (22-24 mai 2023). Psychologie expérimentale : Ses séances de thérapie [Communication orale]. Pint of Science, Clermont-Ferrand, France.'
+- title: Autres projets de recherche
+  type: time_table
+  contents:
+  - title: Registered Replication Report
+    year: 2022 - 2024
+    description:
+    - Réplication multi-laboratoires du paradigme de compliance induite de la dissonance cognitive, sous la direction de David Vaidis (Université Toulouse Jean Jaurès) et Willem Sleegers (Tilburg University), impliquant 39 laboratoires dans 19 pays. J'ai recueilli les données pour le LAPSCO et contribué au codage des données.
+  - title: Déshumanisation perceptive des femmes voilées
+    year: '2025'
+    description:
+    - À l'aide du paradigme de reconnaissance de visages inversés, ce projet examine si les femmes voilées sont plus déshumanisées que les autres femmes, et si cet effet est d'origine sociale (le voile comme marqueur d'appartenance à une minorité religieuse) ou perceptive (dissimulation partielle du visage). En collaboration avec Gaëlle Marinthe (Université Clermont Auvergne), Benoit Montalan (Université de Rouen), Alice Kasper et Pascaline Van Oost (UCLouvain).
+  - title: Conscience du futur et choix politique
+    year: '2026'
+    description:
+    - En collaboration avec Fanny Lalot (Université de Bâle). Ce projet examine comment la conscience du futur est liée aux préférences idéologiques associées à la hiérarchie sociale, et comment elle contribue au soutien aux politiques publiques et à la participation à l'action collective. Séjour de recherche In-Doc financé.
+  - title: Validation française de l'échelle de multiculturalisme
+    year: '2026'
+    description:
+    - Validation française de l'échelle de multiculturalisme révisée, avec Serge Guimond et Armelle Nugier (Université Clermont Auvergne), dans le cadre d'un projet international coordonné par John Berry, Maria Stogianni, Dmitry Grigoryev et Saba Safdar. J'ai conduit la conception du protocole expérimental, le recueil et l'analyse des données, ainsi que la rédaction de la section des résultats.
+- title: Compétences techniques
   type: nested_list
   contents:
-    - title: Sujet 1.
-      items:
-        - Description 1.
-        - Description 2.
-    - title: Sujet 2.
-      items:
-        - Description 1.
-        - Description 2.
-
-- title: Autres Intérêts
+  - title: Méthodologie
+    items:
+    - 'Conception expérimentale et recueil de données : OpenSesame'
+    - 'Recueil de données par questionnaire : LimeSurvey, Qualtrics'
+    - 'Science ouverte : Open Science Framework, HAL'
+  - title: Traitement et analyse des données
+    items:
+    - R (par ex. lme4, ggplot2) et Jamovi
+    - Modèles linéaires généralisés (approche fréquentiste)
+    - Analyses de puissance
+    - Modélisation par équations structurelles (AFE, AFC, invariance, analyse de chemins, médiations)
+- title: Affiliations
   type: list
   contents:
-    - <u>Loisirs:</u> Loisir 1, Loisir 2, etc.
+  - Association européenne de psychologie sociale (EASP)
+  - Association pour la Diffusion de la Recherche Internationale en Psychologie Sociale (ADRIPS)
+  - Association Francophone pour la Recherche en Psychologie Politique (AFR-PSYPOL)
+- title: Responsabilités académiques
+  type: time_table
+  contents:
+  - title: Relecture scientifique
+    description:
+    - Peer Community in Registered Report (PCI RR)
+  - title: Bénévole, ADRIPS
+    year: Depuis 2024
+    description:
+    - Co-responsable de la communication sur les réseaux sociaux pour promouvoir les événements de l'association.
+  - title: Représentant élu des doctorants, École Doctorale LLSHS (ED 370)
+    year: 2024 - 2026
+  - title: Représentant élu des étudiants, Conseil scientifique de l'UFR de Psychologie, Sciences Sociales et Sciences de l'Éducation
+    year: 2024 - 2026
+  - title: Comité d'organisation, 4e Small Winter Meetings (LAPSCO)
+    year: '2025'
+    description:
+    - Journées d'échanges scientifiques pour jeunes chercheurs.
+  - title: Comité d'organisation, 3e Small Summer Meetings (LAPSCO)
+    year: '2024'
+    description:
+    - Journées d'échanges scientifiques pour jeunes chercheurs.
+- title: Bourses et distinctions
+  type: time_table
+  contents:
+  - year: '2026'
+    items:
+    - Bourse de mobilité de l'ADRIPS (860 €)
+    - Aide de l'Université Clermont Auvergne, I-SITE Clermont 2026, « Séjour de recherche doctoral » (1 259 €)
+  - year: '2022'
+    items:
+    - Contrat doctoral de l'École Doctorale LLSHS
