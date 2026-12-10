@@ -14,76 +14,62 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-sobre",
-    title: "sobre",
+    id: "nav-à-propos",
+    title: "à propos",
     section: "menu de navigation",
     handler: () => {
       window.location.href = "/";
     },
   },{id: "nav-blog",
           title: "blog",
-          description: "um tema simples para acadêmicos",
+          description: "actualités et réflexions",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-publicações",
-          title: "publicações",
-          description: "publicações por categoria em ordem cronológica reversa. gerado pelo jekyll-scholar.",
+        },{id: "nav-publications",
+          title: "publications",
+          description: "publications par ordre chronologique inverse.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-projetos",
-          title: "projetos",
-          description: "Uma crescente coleção de seus projetos interessantes.",
+        },{id: "nav-projets",
+          title: "projets",
+          description: "Une collection de projets.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-repositórios",
-          title: "repositórios",
-          description: "Edite o `_data/repositories.yml` e mude as listas `github_users` e `github_repos` para incluir seu próprio perfil do GitHub e repositórios.",
+        },{id: "nav-dépôts",
+          title: "dépôts",
+          description: "Mes projets et dépôts GitHub.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/repositories/";
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "Esta é uma descrição da página. Você pode modificá-la em &#39;_pages/cv.md&#39;. Também pode alterar ou remover o botão no topo de download de pdf.",
+          description: "Mon curriculum vitae.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-ensino",
-          title: "ensino",
-          description: "Materiais de cursos que você ministrou. Substitua esse texto com sua descrição.",
+        },{id: "nav-enseignement",
+          title: "enseignement",
+          description: "Enseignements à l&#39;Université Clermont Auvergne.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "nav-membros",
-          title: "membros",
-          description: "membros do grupo de pesquisa ou laboratório",
+        },{id: "nav-people",
+          title: "people",
+          description: "members of the lab or group",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/people/";
           },
-        },{id: "dropdown-estante-de-livros",
-              title: "estante de livros",
-              description: "",
-              section: "déroulant",
-              handler: () => {
-                window.location.href = "/books/";
-              },
-            },{id: "dropdown-blog",
-              title: "blog",
-              description: "",
-              section: "déroulant",
-              handler: () => {
-                window.location.href = "/blog/";
-              },
-            },{id: "dropdown-bibliothèque",
+        },{id: "dropdown-bibliothèque",
               title: "bibliothèque",
               description: "",
               section: "déroulant",
@@ -369,7 +355,7 @@ ninja.data = [{
         section: "articles",
         handler: () => {
           
-            window.location.href = "/assets/pdf/pt-br/example_pdf.pdf";
+            window.location.href = "/assets/pdf/en-us/example_pdf.pdf";
           
         },
       },{id: "post-a-post-with-diagrams",
@@ -427,11 +413,11 @@ ninja.data = [{
             window.location.href = "/blog/2015/math/";
           
         },
-      },{id: "post-uma-postagem-com-código",
+      },{id: "post-a-post-with-code",
         
-          title: "uma postagem com código",
+          title: "a post with code",
         
-        description: "um exemplo de uma postagem em um blog com código",
+        description: "an example of a blog post with some code",
         section: "articles",
         handler: () => {
           
@@ -465,45 +451,45 @@ ninja.data = [{
           description: "",
           section: "",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-um-anúncio-simples-em-uma-linha",
-          title: 'Um anúncio simples em uma linha.',
+            },},{id: "news-a-simple-inline-announcement",
+          title: 'A simple inline announcement.',
           description: "",
-          section: "actualités",},{id: "news-um-anúncio-longo-com-detalhes",
-          title: 'Um anúncio longo com detalhes',
+          section: "actualités",},{id: "news-a-long-announcement-with-details",
+          title: 'A long announcement with details',
           description: "",
           section: "actualités",handler: () => {
               window.location.href = "/news/announcement_2/";
-            },},{id: "news-um-anúncio-simples-em-uma-linha-com-markdown-emoji-sparkles-smile",
-          title: 'Um anúncio simples em uma linha com Markdown emoji! :sparkles: :smile:',
+            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
+          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "actualités",},{id: "projects-projeto-1",
-          title: 'projeto 1',
-          description: "com imagem de fundo",
+          section: "actualités",},{id: "projects-project-1",
+          title: 'project 1',
+          description: "with background image",
           section: "projets",handler: () => {
               window.location.href = "/projects/1_project/";
-            },},{id: "projects-projeto-2",
-          title: 'projeto 2',
-          description: "um projeto com imagem de fundo e comentários do giscus",
+            },},{id: "projects-project-2",
+          title: 'project 2',
+          description: "a project with a background image and giscus comments",
           section: "projets",handler: () => {
               window.location.href = "/projects/2_project/";
-            },},{id: "projects-projeto-3-com-um-nome-bem-longo",
-          title: 'projeto 3 com um nome bem longo',
-          description: "um projeto que redireciona pra outro website",
+            },},{id: "projects-project-3-with-very-long-name",
+          title: 'project 3 with very long name',
+          description: "a project that redirects to another website",
           section: "projets",handler: () => {
               window.location.href = "/projects/3_project/";
-            },},{id: "projects-projeto-4",
-          title: 'projeto 4',
-          description: "outro sem imagem",
+            },},{id: "projects-project-4",
+          title: 'project 4',
+          description: "another without an image",
           section: "projets",handler: () => {
               window.location.href = "/projects/4_project/";
-            },},{id: "projects-projeto-5",
-          title: 'projeto 5',
-          description: "um projeto com imagem de fundo",
+            },},{id: "projects-project-5",
+          title: 'project 5',
+          description: "a project with a background image",
           section: "projets",handler: () => {
               window.location.href = "/projects/5_project/";
-            },},{id: "projects-projeto-6",
-          title: 'projeto 6',
-          description: "um projeto sem imagem",
+            },},{id: "projects-project-6",
+          title: 'project 6',
+          description: "a project with no image",
           section: "projets",handler: () => {
               window.location.href = "/projects/6_project/";
             },},{id: "projects-project-7",
