@@ -3,13 +3,12 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: Sylvain
+first_name: [Sylvain]
 middle_name: 
-last_name: Ferreira
+last_name: [Ferreira]
 keywords: psychologie sociale, orientation à la dominance sociale, relations intergroupes, normes sociales
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
-pagination:
 url: https://sylvainferreira.github.io
 baseurl:
 last_updated: false # set to true if you want to display last updated in the footer
