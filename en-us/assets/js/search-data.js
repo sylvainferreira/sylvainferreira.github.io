@@ -50,14 +50,14 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "This is a description of the page. You can modify it in &#39;_pages/cv.md&#39;. You can also change or remove the top pdf download button.",
+          description: "My curriculum vitae.",
           section: "Navigation menu",
           handler: () => {
             window.location.href = "/en-us/cv/";
           },
         },{id: "nav-teaching",
           title: "teaching",
-          description: "Materials for courses you taught. Replace this text with your description.",
+          description: "Courses taught at Université Clermont Auvergne.",
           section: "Navigation menu",
           handler: () => {
             window.location.href = "/en-us/teaching/";

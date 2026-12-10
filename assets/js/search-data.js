@@ -57,7 +57,7 @@ ninja.data = [{
           },
         },{id: "nav-enseignement",
           title: "enseignement",
-          description: "Enseignements en psychologie.",
+          description: "Enseignements à l&#39;Université Clermont Auvergne.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/teaching/";
