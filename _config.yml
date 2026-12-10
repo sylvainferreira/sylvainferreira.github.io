@@ -3,9 +3,9 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: [Sylvain]
+first_name: Sylvain
 middle_name: 
-last_name: [Ferreira]
+last_name: Ferreira
 keywords: psychologie sociale, orientation à la dominance sociale, relations intergroupes, normes sociales
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -196,8 +196,6 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/en-us/about_einstein.md
-  - _pages/pt-br/about_einstein.md
   - purgecss.config.js
   - README.md
   - README.pt-br.md
@@ -205,6 +203,10 @@ exclude:
   - UPGRADING.md
   - UPGRADING.pt-br.md
   - vendor
+  - _pages/pt-br
+  - _news/pt-br
+  - _posts/pt-br
+  - _projects/pt-br
 keep_files:
   - CNAME
   - .nojekyll
@@ -282,8 +284,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Ferreira]
+  first_name: [Sylvain, S.]
 
   style: apa
   locale: en
