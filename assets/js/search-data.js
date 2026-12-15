@@ -21,7 +21,7 @@ ninja.data = [{
       window.location.href = "/";
     },
   },{id: "nav-publications",
-          title: "publications",
+          title: "Publications",
           description: "publications par ordre chronologique inverse.",
           section: "menu de navigation",
           handler: () => {
