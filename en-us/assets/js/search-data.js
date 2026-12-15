@@ -42,7 +42,7 @@ ninja.data = [{
             window.location.href = "/en-us/cv/";
           },
         },{id: "nav-teaching",
-          title: "teaching",
+          title: "Teaching",
           description: "Courses taught at Université Clermont Auvergne.",
           section: "Navigation menu",
           handler: () => {
