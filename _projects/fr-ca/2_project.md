@@ -17,6 +17,6 @@ Deux questions guident ce travail.
 - La FC est-elle associée à ces orientations idéologiques, ou s'en distingue-t-elle ?
 - Selon le niveau d'ODS, la FC conduit-elle à soutenir des formes différentes d'action collective, plutôt conservatrices ou progressistes, normatives ou non normatives ?
 
-Le projet repose sur des études quantitatives, conduites selon les principes de la science ouverte (préenregistrement des hypothèses et des analyses, partage du matériel et des données sur l'Open Science Framework).
+Le projet repose sur des études quantitatives, conduites selon les principes de la science ouverte (préenregistrement des hypothèses et des analyses, partage du matériel et des données).
 
 Ce projet de recherche doctoral financé (In-Doc) à Bâle en mai 2026, a été soutenu par l'ADRIPS et l'I-SITE de l'Université Clermont Auvergne. Les manuscrits associés sont soumis.
