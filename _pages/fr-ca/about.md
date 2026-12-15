@@ -3,7 +3,7 @@ page_id: about
 layout: about
 title: à propos
 permalink: /
-subtitle: Docteur en psychologie sociale. ATER à l'Université Clermont Auvergne.
+subtitle: Docteur en psychologie sociale et ATER à l'Université Clermont Auvergne (LAPSCO, UMR CNRS 6024).
 
 profile:
   align: right
@@ -32,6 +32,7 @@ latest_posts:
 
 Je suis docteur en psychologie sociale et ATER à l'Université Clermont Auvergne, au sein du Laboratoire de Psychologie Sociale et Cognitive (LAPSCO, UMR 6024, CNRS). J'ai soutenu ma thèse le 25 juin 2026, sous la direction d'Armelle Nugier et de Delphine Martinot. Elle portait sur la laïcité française comme mythe légitimateur du préjugé et sur le rôle de l'orientation à la dominance sociale.
 
-Mes recherches s'appuient sur la théorie de la dominance sociale et étudient comment les contextes normatifs régulent l'expression des motivations hiérarchiques (SDO-D et SDO-E), avec des effets sur les attitudes intergroupes et le préjugé. Je m'intéresse en parallèle à la façon dont ces dispositions idéologiques se combinent aux dynamiques sociales et politiques, y compris en ligne. Mes projets actuels incluent la déshumanisation perceptive des femmes voilées, la conscience du futur et l'engagement politique (avec Fanny Lalot, à l'Université de Bâle) et la validation française de l'échelle d'idéologie multiculturelle.
+Mes recherches s'appuient sur la théorie de la dominance sociale et étudient comment les contextes normatifs régulent l'expression des motivations hiérarchiques (ODS-D et ODS-E), avec des effets sur les attitudes intergroupes et les préjugés. Plus généralement, je m'intéresse à la façon dont les dispositions idéologiques se combinent aux dynamiques sociales et politiques. 
 
-J'enseigne la psychologie à l'Université Clermont Auvergne, notamment auprès d'étudiants en soins infirmiers, et je participe à la communication scientifique de l'ADRIPS.
+Mes projets actuels incluent la déshumanisation perceptive des femmes voilées, la conscience du futur et l'engagement politique (avec Fanny Lalot, à l'Université de Bâle) et la validation française de l'échelle d'idéologie multiculturelle.
+
