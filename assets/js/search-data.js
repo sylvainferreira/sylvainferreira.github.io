@@ -438,8 +438,8 @@ ninja.data = [{
           description: "Paradigme de reconnaissance de visages inversés (depuis 2025)",
           section: "projets",handler: () => {
               window.location.href = "/projects/dehumanization/";
-            },},{id: "projects-conscience-du-futur-et-choix-politique",
-          title: 'Conscience du futur et choix politique',
+            },},{id: "projects-conscience-des-futurs-et-engagement-politique",
+          title: 'Conscience des futurs et engagement politique',
           description: "Avec Fanny Lalot, Université de Bâle (2026)",
           section: "projets",handler: () => {
               window.location.href = "/projects/futures-consciousness/";
