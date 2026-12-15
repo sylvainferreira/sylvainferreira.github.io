@@ -1,7 +1,7 @@
 ---
 page_id: project_4
 layout: page
-title: "Conscience du futur et choix politique"
+title: "Conscience des futurs et engagement politique"
 description: "Avec Fanny Lalot, Université de Bâle (2026)"
 permalink: /projects/futures-consciousness/
 importance: 2
