@@ -20,14 +20,7 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-blog",
-          title: "blog",
-          description: "actualités et réflexions",
-          section: "menu de navigation",
-          handler: () => {
-            window.location.href = "/blog/";
-          },
-        },{id: "nav-publications",
+  },{id: "nav-publications",
           title: "publications",
           description: "publications par ordre chronologique inverse.",
           section: "menu de navigation",
@@ -36,17 +29,10 @@ ninja.data = [{
           },
         },{id: "nav-projets",
           title: "projets",
-          description: "Une collection de projets.",
+          description: "Projets de recherche.",
           section: "menu de navigation",
           handler: () => {
             window.location.href = "/projects/";
-          },
-        },{id: "nav-dépôts",
-          title: "dépôts",
-          description: "Mes projets et dépôts GitHub.",
-          section: "menu de navigation",
-          handler: () => {
-            window.location.href = "/repositories/";
           },
         },{id: "nav-cv",
           title: "cv",
@@ -62,28 +48,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "nav-people",
-          title: "people",
-          description: "members of the lab or group",
-          section: "menu de navigation",
-          handler: () => {
-            window.location.href = "/people/";
-          },
-        },{id: "dropdown-bibliothèque",
-              title: "bibliothèque",
-              description: "",
-              section: "déroulant",
-              handler: () => {
-                window.location.href = "/books/";
-              },
-            },{id: "dropdown-blog",
-              title: "blog",
-              description: "",
-              section: "déroulant",
-              handler: () => {
-                window.location.href = "/blog/";
-              },
-            },{id: "post-a-post-with-plotly-js",
+        },{id: "post-a-post-with-plotly-js",
         
           title: "a post with plotly.js",
         
@@ -462,51 +427,31 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "actualités",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
+          section: "actualités",},{id: "projects-laïcité-française-et-dominance-sociale",
+          title: 'Laïcité française et dominance sociale',
+          description: "Recherche doctorale sur la laïcité comme mythe légitimateur des préjugés (2022-2026)",
           section: "projets",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
+              window.location.href = "/projects/secularism/";
+            },},{id: "projects-réplication-multi-laboratoires-de-la-dissonance-cognitive",
+          title: 'Réplication multi-laboratoires de la dissonance cognitive',
+          description: "Réplication enregistrée du paradigme de compliance induite (2022-2024)",
           section: "projets",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
+              window.location.href = "/projects/dissonance-replication/";
+            },},{id: "projects-déshumanisation-perceptive-des-femmes-voilées",
+          title: 'Déshumanisation perceptive des femmes voilées',
+          description: "Paradigme de reconnaissance de visages inversés (depuis 2025)",
           section: "projets",handler: () => {
-              window.location.href = "/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
+              window.location.href = "/projects/dehumanization/";
+            },},{id: "projects-conscience-du-futur-et-choix-politique",
+          title: 'Conscience du futur et choix politique',
+          description: "Avec Fanny Lalot, Université de Bâle (2026)",
           section: "projets",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
+              window.location.href = "/projects/futures-consciousness/";
+            },},{id: "projects-validation-française-de-l-39-échelle-de-multiculturalisme",
+          title: 'Validation française de l&amp;#39;échelle de multiculturalisme',
+          description: "Échelle révisée d&#39;idéologie multiculturelle (MCI-r), 2026",
           section: "projets",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
-          section: "projets",handler: () => {
-              window.location.href = "/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "projets",handler: () => {
-              window.location.href = "/projects/7_project/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "projets",handler: () => {
-              window.location.href = "/projects/8_project/";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
-          section: "projets",handler: () => {
-              window.location.href = "/projects/9_project/";
+              window.location.href = "/projects/multiculturalism-scale/";
             },},{
         id: 'social-email',
         title: 'envoyer un courriel',
