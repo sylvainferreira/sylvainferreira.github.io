@@ -18,7 +18,7 @@ selected_papers: true # affiche les publications marquées selected={true}
 social: true # affiche les icônes de réseaux en bas de page
 
 announcements:
-  enabled: false # passez à true pour afficher les actualités du dossier _news
+  enabled: true
   scrollable: true
   limit: 5
 
