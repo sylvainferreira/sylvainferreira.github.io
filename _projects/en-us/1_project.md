@@ -15,4 +15,4 @@ It draws on Social Dominance Theory, according to which ideologies can act as le
 - Do the liberal and restrictive forms of laïcité function as legitimizing myths of prejudice?
 - How do the two subdimensions of SDO, SDO-D (support for group-based dominance) and SDO-E (opposition to equality), and the normative context shape the expression of prejudice?
 
-The thesis was defended on 25 June 2026. Parts of this work have been presented at the CIPS and EASP conferences, and related manuscripts are listed on the Publications page.
+The dissertation, [French secularism as a legitimizing myth of prejudice: the role of Social Dominance Orientation](https://theses.fr/2026UCFA0056), was defended on 25 June 2026. Part of this work was presented at the CIPS and EASP conferences, and related manuscripts are listed on the Publications page.
