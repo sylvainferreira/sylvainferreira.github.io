@@ -1,5 +1,5 @@
 ---
-page_id: project_4
+page_id: project_2
 layout: page
 title: "Futures consciousness and political choice"
 description: "With Fanny Lalot, University of Basel (2026)"
