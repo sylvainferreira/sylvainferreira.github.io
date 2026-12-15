@@ -433,9 +433,9 @@ ninja.data = [{
           description: "Recherche doctorale sur la laïcité comme mythe légitimateur des préjugés (2022-2026)",
           section: "projets",handler: () => {
               window.location.href = "/projects/secularism/";
-            },},{id: "projects-futures-consciousness-and-political-choice",
-          title: 'Futures consciousness and political choice',
-          description: "With Fanny Lalot, University of Basel (2026)",
+            },},{id: "projects-conscience-des-futurs-et-engagement-politique",
+          title: 'Conscience des futurs et engagement politique',
+          description: "Avec Fanny Lalot, Université de Bâle (2026)",
           section: "projets",handler: () => {
               window.location.href = "/projects/futures-consciousness/";
             },},{id: "projects-déshumanisation-perceptive-des-femmes-voilées",
@@ -443,11 +443,11 @@ ninja.data = [{
           description: "Paradigme de reconnaissance de visages inversés (depuis 2025)",
           section: "projets",handler: () => {
               window.location.href = "/projects/dehumanization/";
-            },},{id: "projects-conscience-des-futurs-et-engagement-politique",
-          title: 'Conscience des futurs et engagement politique',
-          description: "Avec Fanny Lalot, Université de Bâle (2026)",
+            },},{id: "projects-french-validation-of-the-multiculturalism-scale",
+          title: 'French validation of the multiculturalism scale',
+          description: "Revised Multicultural Ideology Scale (MCI-r), 2026",
           section: "projets",handler: () => {
-              window.location.href = "/projects/futures-consciousness/";
+              window.location.href = "/projects/multiculturalism-scale/";
             },},{id: "projects-validation-française-de-l-39-échelle-de-multiculturalisme",
           title: 'Validation française de l&amp;#39;échelle de multiculturalisme',
           description: "Échelle révisée d&#39;idéologie multiculturelle (MCI-r), 2026",
