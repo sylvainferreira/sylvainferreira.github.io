@@ -416,16 +416,16 @@ ninja.data = [{
           description: "",
           section: "",handler: () => {
               window.location.href = "/en-us/books/the_godfather/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
-          description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
+            },},{id: "news-a-long-announcement-with-details",
           title: 'A long announcement with details',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/en-us/news/announcement_2/";
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+          description: "",
+          section: "News",},{id: "news-i-successfully-defended-my-phd-thesis-on-french-secularism-as-a-legitimizing-myth-of-prejudice-and-the-role-of-social-dominance-orientation",
+          title: 'I successfully defended my PhD thesis on French secularism as a legitimizing myth...',
           description: "",
           section: "News",},{id: "projects-french-secularism-and-social-dominance",
           title: 'French secularism and social dominance',
