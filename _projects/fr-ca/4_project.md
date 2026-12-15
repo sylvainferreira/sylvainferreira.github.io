@@ -1,5 +1,5 @@
 ---
-page_id: project_5
+page_id: project_4
 layout: page
 title: "Validation française de l'échelle de multiculturalisme"
 description: "Échelle révisée d'idéologie multiculturelle (MCI-r), 2026"
