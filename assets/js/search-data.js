@@ -42,7 +42,7 @@ ninja.data = [{
             window.location.href = "/cv/";
           },
         },{id: "nav-enseignement",
-          title: "enseignement",
+          title: "Enseignement",
           description: "Enseignements à l&#39;Université Clermont Auvergne.",
           section: "menu de navigation",
           handler: () => {
