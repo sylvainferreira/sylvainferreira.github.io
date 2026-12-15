@@ -443,11 +443,6 @@ ninja.data = [{
           description: "Paradigme de reconnaissance de visages inversés (depuis 2025)",
           section: "projets",handler: () => {
               window.location.href = "/projects/dehumanization/";
-            },},{id: "projects-french-validation-of-the-multiculturalism-scale",
-          title: 'French validation of the multiculturalism scale',
-          description: "Revised Multicultural Ideology Scale (MCI-r), 2026",
-          section: "projets",handler: () => {
-              window.location.href = "/projects/multiculturalism-scale/";
             },},{id: "projects-validation-française-de-l-39-échelle-de-multiculturalisme",
           title: 'Validation française de l&amp;#39;échelle de multiculturalisme',
           description: "Échelle révisée d&#39;idéologie multiculturelle (MCI-r), 2026",

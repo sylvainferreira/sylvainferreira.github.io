@@ -448,11 +448,6 @@ ninja.data = [{
           description: "Revised Multicultural Ideology Scale (MCI-r), 2026",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/multiculturalism-scale/";
-            },},{id: "projects-validation-française-de-l-39-échelle-de-multiculturalisme",
-          title: 'Validation française de l&amp;#39;échelle de multiculturalisme',
-          description: "Échelle révisée d&#39;idéologie multiculturelle (MCI-r), 2026",
-          section: "Projects",handler: () => {
-              window.location.href = "/en-us/projects/multiculturalism-scale/";
             },},{
         id: 'social-email',
         title: 'Send an email',
