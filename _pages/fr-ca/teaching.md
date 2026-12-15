@@ -2,7 +2,7 @@
 page_id: teaching
 layout: page
 permalink: /teaching/
-title: enseignement
+title: Enseignement
 description: Enseignements à l'Université Clermont Auvergne.
 nav: true
 nav_order: 5
