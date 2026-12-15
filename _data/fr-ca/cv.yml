@@ -12,7 +12,7 @@
 - title: Intérêts de recherche
   type: list
   contents:
-  - Mes recherches portent sur les mécanismes idéologiques qui légitiment les inégalités et maintiennent les systèmes hiérarchiques, avec un intérêt particulier pour l'orientation à la dominance sociale (SDO) et ses sous-dimensions (SDO-D, SDO-E). En m'appuyant sur la théorie de la dominance sociale, j'étudie comment les contextes normatifs et sociaux régulent l'expression des motivations favorisant la hiérarchie et façonnent leurs conséquences sur les attitudes intergroupes, les préjugés et le soutien à des visions du monde excluantes ou violentes, notamment la façon dont des idéologies comme la laïcité française peuvent servir d'outils de légitimation dans le contexte sociopolitique français. Plus largement, je m'intéresse à la manière dont les dispositions idéologiques individuelles interagissent avec les dynamiques sociales et politiques, y compris celles qui se déploient en ligne, pour façonner les relations intergroupes et, parfois, les processus de radicalisation.
+  - Mes recherches portent sur les mécanismes idéologiques qui légitiment les inégalités et maintiennent les systèmes hiérarchiques, avec un intérêt particulier pour l'orientation à la dominance sociale (ODS) et ses sous-dimensions (ODS-D, ODS-E). En m'appuyant sur la théorie de la dominance sociale, j'étudie comment les contextes normatifs et sociaux régulent l'expression des motivations favorisant la hiérarchie et façonnent leurs conséquences sur les attitudes intergroupes, les préjugés et le soutien à des visions du monde excluantes ou violentes, notamment la façon dont des idéologies comme la laïcité française peuvent servir d'outils de légitimation dans le contexte sociopolitique français. Plus largement, je m'intéresse à la manière dont les dispositions idéologiques individuelles interagissent avec les dynamiques sociales et politiques, pour façonner les relations intergroupes et, parfois, les processus de radicalisation.
 - title: Formation
   type: time_table
   contents:
@@ -41,7 +41,7 @@
 - title: Expérience
   type: time_table
   contents:
-  - title: Séjour de recherche doctoral (In-Doc)
+  - title: Séjour de recherche doctoral (In-Doc financé)
     institution: Center of Social Psychology, University of Basel, Switzerland
     year: Mai 2026
     description:
@@ -51,7 +51,7 @@
     institution: LAPSCO (UMR CNRS 6024), Université Clermont Auvergne
     year: Oct. 2025 - août 2027
     description:
-    - Poste de deux ans à l'UFR de Psychologie, Sciences Sociales et Sciences de l'Éducation de l'Université Clermont Auvergne.
+    - Deux années d'ATER à l'UFR de Psychologie, Sciences Sociales et Sciences de l'Éducation de l'Université Clermont Auvergne.
   - title: Doctorant contractuel avec mission d'enseignement
     institution: LAPSCO (UMR CNRS 6024), Université Clermont Auvergne
     year: 2022 - 2026
@@ -142,25 +142,6 @@
   - year: '2023'
     items:
     - 'Ferreira, S., & Harrington, R. (22-24 mai 2023). Psychologie expérimentale : Ses séances de thérapie [Communication orale]. Pint of Science, Clermont-Ferrand, France.'
-- title: Autres projets de recherche
-  type: time_table
-  contents:
-  - title: Registered Replication Report
-    year: 2022 - 2024
-    description:
-    - Réplication multi-laboratoires du paradigme de compliance induite de la dissonance cognitive, sous la direction de David Vaidis (Université Toulouse Jean Jaurès) et Willem Sleegers (Tilburg University), impliquant 39 laboratoires dans 19 pays. J'ai recueilli les données pour le LAPSCO et contribué au codage des données.
-  - title: Déshumanisation perceptive des femmes voilées
-    year: '2025'
-    description:
-    - À l'aide du paradigme de reconnaissance de visages inversés, ce projet examine si les femmes voilées sont plus déshumanisées que les autres femmes, et si cet effet est d'origine sociale (le voile comme marqueur d'appartenance à une minorité religieuse) ou perceptive (dissimulation partielle du visage). En collaboration avec Gaëlle Marinthe (Université Clermont Auvergne), Benoit Montalan (Université de Rouen), Alice Kasper et Pascaline Van Oost (UCLouvain).
-  - title: Conscience du futur et choix politique
-    year: '2026'
-    description:
-    - En collaboration avec Fanny Lalot (Université de Bâle). Ce projet examine comment la conscience du futur est liée aux préférences idéologiques associées à la hiérarchie sociale, et comment elle contribue au soutien aux politiques publiques et à la participation à l'action collective. Séjour de recherche In-Doc financé.
-  - title: Validation française de l'échelle de multiculturalisme
-    year: '2026'
-    description:
-    - Validation française de l'échelle de multiculturalisme révisée, avec Serge Guimond et Armelle Nugier (Université Clermont Auvergne), dans le cadre d'un projet international coordonné par John Berry, Maria Stogianni, Dmitry Grigoryev et Saba Safdar. J'ai conduit la conception du protocole expérimental, le recueil et l'analyse des données, ainsi que la rédaction de la section des résultats.
 - title: Compétences techniques
   type: nested_list
   contents:
@@ -189,6 +170,10 @@
     - Peer Community in Registered Report (PCI RR)
   - title: Bénévole, ADRIPS
     year: Depuis 2024
+    description:
+    - Co-responsable de la communication sur les réseaux sociaux pour promouvoir les événements de l'association.
+    - title: Bénévole, AFR-PSYPOL
+    year: Depuis fin 2026
     description:
     - Co-responsable de la communication sur les réseaux sociaux pour promouvoir les événements de l'association.
   - title: Représentant élu des doctorants, École Doctorale LLSHS (ED 370)
