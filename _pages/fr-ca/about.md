@@ -1,7 +1,7 @@
 ---
 page_id: about
 layout: about
-title: à propos
+title: À propos
 permalink: /
 subtitle: >
   ATER en psychologie sociale<br>
