@@ -1,5 +1,5 @@
 ---
-page_id: project_4
+page_id: project_2
 layout: page
 title: "Conscience des futurs et engagement politique"
 description: "Avec Fanny Lalot, Université de Bâle (2026)"
