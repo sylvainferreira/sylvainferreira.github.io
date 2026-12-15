@@ -12,10 +12,6 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false 
-  more_info: >
-    <p>LAPSCO (UMR 6024, CNRS)</p>
-    <p>Université Clermont Auvergne</p>
-    <p>Clermont-Ferrand, France</p>
 
 selected_papers: true # affiche les publications marquées selected={true}
 social: true # affiche les icônes de réseaux en bas de page
