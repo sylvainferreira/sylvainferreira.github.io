@@ -15,7 +15,7 @@ I have taught psychology at Université Clermont Auvergne since 2022, first as a
 All courses are taught in the Faculty of Psychology, Social Sciences and Educational Sciences, except where indicated.
 
 | Course | Level | Hours | Content |
-| --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: |
 | Social Psychology | Bachelor's year 1 | 236 | Introduction to social psychology, causal attribution, impression formation, social categorization, stereotypes and prejudice, cultural influence, conformism. Additional responsibility: preparation of exam support. |
 | Scientific Method | Bachelor's year 1 | 62 | Introduction to scientific psychology and to reading study results, descriptive, correlational and experimental methods, hypotheses and variables, main and interaction effects, research ethics. Additional responsibility: preparation of exam support. |
 | Statistics | Bachelor's year 1 | 28 | Statistical theory and methods, levels of measurement, samples and populations, graphical representations, interpretation of p-values. |
@@ -29,8 +29,8 @@ All courses are taught in the Faculty of Psychology, Social Sciences and Educati
 
 ## Supervision of student research
 
-At Université Clermont Auvergne, I have co-supervised student research projects, mostly with Armelle Nugier, on topics related to my doctoral research.
+At Université Clermont Auvergne, I have co-supervised student research projects, on topics related to my doctoral research.
 
-- Professional internship towards the title of psychologist (Master's year 2): one student, 2026-2027 (ongoing).
+- Supervision of a student for her professional internship towards the title of psychologist (Master's year 2) | 2026-2027 (ongoing).
 - Research projects (Master's year 1): six students between 2022 and 2027, including one ongoing project on futures consciousness and ideological dispositions.
 - Research discovery internships (undergraduate): three students between 2022 and 2025.
