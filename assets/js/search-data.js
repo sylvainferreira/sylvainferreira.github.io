@@ -416,8 +416,8 @@ ninja.data = [{
           description: "",
           section: "",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-paper-published-in-the-international-review-of-social-psychology-french-validation-of-the-social-dominance-orientation-scale-sdo-with-armelle-nugier",
-          title: 'Paper published in the International Review of Social Psychology: French validation of the...',
+            },},{id: "news-article-publié-dans-l-international-review-of-social-psychology-sur-la-validation-française-de-l-échelle-d-orientation-à-la-dominance-sociale-sdo-avec-armelle-nugier",
+          title: 'Article publié dans l’International Review of Social Psychology, sur la validation française de...',
           description: "",
           section: "actualités",},{id: "news-doctoral-research-stay-at-the-center-of-social-psychology-university-of-basel-with-fanny-lalot",
           title: 'Doctoral research stay at the Center of Social Psychology, University of Basel, with...',
