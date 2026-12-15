@@ -28,8 +28,10 @@ latest_posts:
   limit: 3
 ---
 
-Je suis docteur en psychologie sociale et ATER à l'Université Clermont Auvergne, au sein du Laboratoire de Psychologie Sociale et Cognitive (LAPSCO, UMR 6024, CNRS). J'ai soutenu ma thèse le 25 juin 2026.
+**Comment les idéologies qui légitiment les inégalités s'expriment-elles, et dans quels contextes sociaux gagnent-elles en force ?**
 
-Mes recherches portent sur l'orientation à la dominance sociale, les contextes normatifs et les attitudes intergroupes. J'enseigne la psychologie, notamment auprès d'étudiants en soins infirmiers.
+Je suis docteur en psychologie sociale et ATER à l'Université Clermont Auvergne, au sein du Laboratoire de Psychologie Sociale et Cognitive (LAPSCO, UMR 6024, CNRS). J'ai soutenu ma thèse le 25 juin 2026, sous la direction d'Armelle Nugier et de Delphine Martinot. Elle portait sur la laïcité française comme mythe légitimateur du préjugé et sur le rôle de l'orientation à la dominance sociale.
 
-Vous trouverez ci-dessous mes publications, mon CV et mes principaux liens académiques.
+Mes recherches s'appuient sur la théorie de la dominance sociale et étudient comment les contextes normatifs régulent l'expression des motivations hiérarchiques (SDO-D et SDO-E), avec des effets sur les attitudes intergroupes et le préjugé. Je m'intéresse en parallèle à la façon dont ces dispositions idéologiques se combinent aux dynamiques sociales et politiques, y compris en ligne. Mes projets actuels incluent la déshumanisation perceptive des femmes voilées, la conscience du futur et l'engagement politique (avec Fanny Lalot, à l'Université de Bâle) et la validation française de l'échelle d'idéologie multiculturelle.
+
+J'enseigne la psychologie à l'Université Clermont Auvergne, notamment auprès d'étudiants en soins infirmiers, et je participe à la communication scientifique de l'ADRIPS.
