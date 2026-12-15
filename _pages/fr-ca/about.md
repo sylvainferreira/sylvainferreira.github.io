@@ -30,12 +30,10 @@ latest_posts:
 
 **Comment les normes sociales et les idéologies façonnent-elles les comportements intergroupes ?**
 
-Je suis docteur en psychologie sociale et ATER à l'Université Clermont Auvergne, au sein du Laboratoire de Psychologie Sociale et Cognitive (LAPSCO, UMR 6024, CNRS). J'ai soutenu ma thèse le 25 juin 2026, sous la direction d'Armelle Nugier et de Delphine Martinot. Elle portait sur la laïcité française comme mythe légitimateur du préjugé et sur le rôle de l'orientation à la dominance sociale (ODS).
+Je suis docteur en psychologie sociale et ATER à l'Université Clermont Auvergne, au sein du Laboratoire de Psychologie Sociale et Cognitive ([LAPSCO](https://www.lapsco.fr/), UMR 6024, CNRS). J'ai soutenu ma thèse le 25 juin 2026. Elle portait sur la laïcité française comme mythe légitimateur du préjugé et sur le rôle de l'orientation à la dominance sociale (ODS).
 
 Mes recherches portent sur la manière dont les normes sociales et les idéologies influencent les comportements intergroupes. Elles s'organisent autour de deux axes.
 
-Le premier axe étudie les politiques de diversité (laïcité, multiculturalisme) en tant que normes de comportement, et la façon dont elles peuvent fonctionner comme des mythes légitimateurs des inégalités. Je m'appuie sur la théorie de la dominance sociale et j'examine comment les contextes normatifs régulent l'expression des motivations hiérarchiques (ODS-D et ODS-E), avec des effets sur les attitudes intergroupes et les préjugés. Dans ce cadre, je travaille aussi sur la validation française de l'échelle d'idéologie multiculturelle.
+Le premier axe étudie les politiques de diversité (laïcité, multiculturalisme) en tant que normes de comportement, et la façon dont elles peuvent fonctionner comme des mythes légitimateurs des inégalités. Je m'appuie sur la théorie de la dominance sociale et j'examine comment les contextes normatifs régulent l'expression des motivations hiérarchiques (ODS-D et ODS-E), avec des effets sur les attitudes intergroupes et les préjugés.
 
-Le second axe porte sur la conscience du futur (*future consciousness*). J'étudie comment elle prédit l'engagement dans des actions collectives, normatives ou non normatives, et comment cet effet varie selon les dispositions idéologiques des individus. Ce travail est mené avec Fanny Lalot, à l'Université de Bâle.
-
-Je mène par ailleurs un projet sur la déshumanisation perceptive des femmes voilées. J'enseigne la psychologie à l'Université Clermont Auvergne, notamment auprès d'étudiants en soins infirmiers.
+Le second axe porte sur la conscience des futurs (*futures consciousness*). J'étudie comment la conscience des futures, à savoir la capacité de l'être humain à comprendre, anticiper, se préparer et accueillir l'avenir, prédit l'engagement dans des actions collectives, normatives ou non normatives, et comment cet effet varie selon les dispositions idéologiques des individus. Ce travail est mené avec Fanny Lalot, à l'Université de Bâle.
