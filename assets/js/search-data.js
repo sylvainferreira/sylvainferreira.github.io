@@ -508,46 +508,39 @@ ninja.data = [{
           section: "projets",handler: () => {
               window.location.href = "/projects/9_project/";
             },},{
-        id: 'social-cv',
-        title: 'CV',
-        section: 'réseaux sociaux',
-        handler: () => {
-          window.open("/assets/pdf/fr-ca//assets/pdf/[LANG]/example_pdf.pdf", "_blank");
-        },
-      },{
         id: 'social-email',
         title: 'envoyer un courriel',
         section: 'réseaux sociaux',
         handler: () => {
-          window.open("mailto:%79%6F%75@%65%78%61%6D%70%6C%65.%63%6F%6D", "_blank");
+          window.open("mailto:%73%79%6C%76%61%69%6E.%66%65%72%72%65%69%72%61@%75%63%61.%66%72", "_blank");
         },
       },{
-        id: 'social-inspire',
-        title: 'Inspire HEP',
+        id: 'social-linkedin',
+        title: 'LinkedIn',
         section: 'réseaux sociaux',
         handler: () => {
-          window.open("https://inspirehep.net/authors/1010907", "_blank");
+          window.open("https://www.linkedin.com/in/sylvain-ferreira-a9a6801b4", "_blank");
         },
       },{
-        id: 'social-rss',
-        title: 'RSS Feed',
+        id: 'social-orcid',
+        title: 'ORCID',
         section: 'réseaux sociaux',
         handler: () => {
-          window.open("/feed.xml", "_blank");
+          window.open("https://orcid.org/0009-0007-3999-016X", "_blank");
+        },
+      },{
+        id: 'social-researchgate',
+        title: 'ResearchGate',
+        section: 'réseaux sociaux',
+        handler: () => {
+          window.open("https://www.researchgate.net/profile/Sylvain_Ferreira/", "_blank");
         },
       },{
         id: 'social-scholar',
         title: 'Google Scholar',
         section: 'réseaux sociaux',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
-        },
-      },{
-        id: 'social-custom_social',
-        title: 'Custom_social',
-        section: 'réseaux sociaux',
-        handler: () => {
-          window.open("https://www.alberteinstein.com/", "_blank");
+          window.open("https://scholar.google.com/citations?user=6Z7okoIAAAAJ", "_blank");
         },
       },{
           id: 'lang-en-us',
