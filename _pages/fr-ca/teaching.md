@@ -15,7 +15,7 @@ J'enseigne la psychologie à l'Université Clermont Auvergne depuis 2022, d'abor
 Tous les cours sont dispensés à l'UFR de Psychologie, Sciences Sociales et Sciences de l'Éducation, sauf indication contraire.
 
 | Cours | Niveau | Heures | Contenu |
-| --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: |
 | Psychologie sociale | L1 | 236 | Introduction à la psychologie sociale, attribution causale, formation d'impressions, catégorisation sociale, stéréotypes et préjugés, influence culturelle, conformisme. Responsabilité complémentaire : préparation de supports de révision pour les examens. |
 | Méthode scientifique | L1 | 62 | Introduction à la psychologie scientifique et à la lecture des résultats d'études, méthodes descriptives, corrélationnelles et expérimentales, hypothèses et variables, effets principaux et d'interaction, éthique de la recherche. Responsabilité complémentaire : préparation de supports de révision pour les examens. |
 | Statistiques | L1 | 28 | Théorie et méthodes statistiques, niveaux de mesure, échantillon et population, représentations graphiques, interprétation des valeurs p. |
@@ -29,8 +29,8 @@ Tous les cours sont dispensés à l'UFR de Psychologie, Sciences Sociales et Sci
 
 ## Encadrement de travaux d'étudiants
 
-À l'Université Clermont Auvergne, j'ai co-encadré des travaux de recherche d'étudiants, le plus souvent avec Armelle Nugier, sur des thèmes liés à ma recherche doctorale.
+À l'Université Clermont Auvergne, j'ai co-encadré des travaux de recherche d'étudiants, sur des thèmes liés à ma recherche doctorale.
 
-- Stage professionnel en vue du titre de psychologue (M2) : une étudiante ou un étudiant, 2026-2027 (en cours).
-- Projets de recherche (M1) : six étudiants entre 2022 et 2027, dont un projet en cours sur la conscience du futur et les dispositions idéologiques.
+- Encadrement d'une étudiante pour son stage professionnel en vue du titre de psychologue (M2) | 2026-2027 (en cours).
+- Projets de recherche (M1) : six étudiants entre 2022 et 2027, dont un projet en cours sur la conscience des futures et les dispositions idéologiques.
 - Stages de découverte de la recherche (licence) : trois étudiants entre 2022 et 2025.
