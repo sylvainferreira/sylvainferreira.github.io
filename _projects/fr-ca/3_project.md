@@ -8,6 +8,6 @@ importance: 3
 related_publications: false
 ---
 
-À l'aide du paradigme de reconnaissance de visages inversés, ce projet examine si les femmes voilées sont plus déshumanisées que les autres femmes, et si cet effet est d'origine sociale (le voile comme marqueur d'appartenance à une minorité religieuse) ou perceptive (dissimulation partielle du visage).
+À l'aide du paradigme de reconnaissance de visages inversés, ce projet vise à étudier la déshumanisation des femmes voilées afin d'explorer si la déshumanisation est due à une origine sociale (le voile comme marqueur d'appartenance à une minorité religieuse) ou perceptive (dissimulation partielle du visage).
 
 En collaboration avec Gaëlle Marinthe (Université Clermont Auvergne), Benoit Montalan (Université de Rouen), Alice Kasper et Pascaline Van Oost (UCLouvain).
