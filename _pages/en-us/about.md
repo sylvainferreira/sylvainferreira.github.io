@@ -3,11 +3,14 @@ page_id: about
 layout: about
 title: about
 permalink: /
-subtitle: PhD in social psychology. Temporary teaching and research fellow (ATER) at Université Clermont Auvergne.
+subtitle: >
+  Temporary teaching and research fellow (ATER) in social psychology<br>
+  <a href="https://www.lapsco.fr/">LAPSCO</a>, Université Clermont Auvergne (UCA)<br>
+  <a href="mailto:sylvain.ferreira@uca.fr">sylvain.ferreira@uca.fr</a>
 
 profile:
   align: right
-  # image: prof_pic.jpg # uncomment once your photo is added to assets/img/
+  image: prof_pic.jpg 
   image_circular: false # crops the image to make it circular if true
   more_info: >
     <p>LAPSCO (UMR 6024, CNRS)</p>
