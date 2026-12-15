@@ -433,16 +433,16 @@ ninja.data = [{
           description: "Recherche doctorale sur la laïcité comme mythe légitimateur des préjugés (2022-2026)",
           section: "projets",handler: () => {
               window.location.href = "/projects/secularism/";
-            },},{id: "projects-déshumanisation-perceptive-des-femmes-voilées",
-          title: 'Déshumanisation perceptive des femmes voilées',
-          description: "Paradigme de reconnaissance de visages inversés (depuis 2025)",
-          section: "projets",handler: () => {
-              window.location.href = "/projects/dehumanization/";
             },},{id: "projects-futures-consciousness-and-political-choice",
           title: 'Futures consciousness and political choice',
           description: "With Fanny Lalot, University of Basel (2026)",
           section: "projets",handler: () => {
               window.location.href = "/projects/futures-consciousness/";
+            },},{id: "projects-déshumanisation-perceptive-des-femmes-voilées",
+          title: 'Déshumanisation perceptive des femmes voilées',
+          description: "Paradigme de reconnaissance de visages inversés (depuis 2025)",
+          section: "projets",handler: () => {
+              window.location.href = "/projects/dehumanization/";
             },},{id: "projects-conscience-des-futurs-et-engagement-politique",
           title: 'Conscience des futurs et engagement politique',
           description: "Avec Fanny Lalot, Université de Bâle (2026)",

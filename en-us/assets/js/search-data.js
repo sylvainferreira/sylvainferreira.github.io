@@ -433,16 +433,16 @@ ninja.data = [{
           description: "Doctoral research on laïcité as a legitimizing myth of prejudice (2022-2026)",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/secularism/";
-            },},{id: "projects-perceptual-dehumanization-of-veiled-women",
-          title: 'Perceptual dehumanization of veiled women',
-          description: "Face inversion paradigm (since 2025)",
-          section: "Projects",handler: () => {
-              window.location.href = "/en-us/projects/dehumanization/";
             },},{id: "projects-futures-consciousness-and-political-choice",
           title: 'Futures consciousness and political choice',
           description: "With Fanny Lalot, University of Basel (2026)",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/futures-consciousness/";
+            },},{id: "projects-perceptual-dehumanization-of-veiled-women",
+          title: 'Perceptual dehumanization of veiled women',
+          description: "Face inversion paradigm (since 2025)",
+          section: "Projects",handler: () => {
+              window.location.href = "/en-us/projects/dehumanization/";
             },},{id: "projects-french-validation-of-the-multiculturalism-scale",
           title: 'French validation of the multiculturalism scale',
           description: "Revised Multicultural Ideology Scale (MCI-r), 2026",
