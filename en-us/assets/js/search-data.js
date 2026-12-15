@@ -416,8 +416,8 @@ ninja.data = [{
           description: "",
           section: "",handler: () => {
               window.location.href = "/en-us/books/the_godfather/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+            },},{id: "news-paper-published-in-the-international-review-of-social-psychology-french-validation-of-the-social-dominance-orientation-scale-sdo-with-armelle-nugier",
+          title: 'Paper published in the International Review of Social Psychology: French validation of the...',
           description: "",
           section: "News",},{id: "news-doctoral-research-stay-at-the-center-of-social-psychology-university-of-basel-with-fanny-lalot",
           title: 'Doctoral research stay at the Center of Social Psychology, University of Basel, with...',
