@@ -448,11 +448,6 @@ ninja.data = [{
           description: "Revised Multicultural Ideology Scale (MCI-r), 2026",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/multiculturalism-scale/";
-            },},{id: "projects-réplication-multi-laboratoires-de-la-dissonance-cognitive",
-          title: 'Réplication multi-laboratoires de la dissonance cognitive',
-          description: "Réplication enregistrée du paradigme de compliance induite (2022-2024)",
-          section: "Projects",handler: () => {
-              window.location.href = "/en-us/projects/dissonance-replication/";
             },},{
         id: 'social-email',
         title: 'Send an email',
