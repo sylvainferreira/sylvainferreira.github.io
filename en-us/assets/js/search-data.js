@@ -433,11 +433,6 @@ ninja.data = [{
           description: "Doctoral research on laïcité as a legitimizing myth of prejudice (2022-2026)",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/secularism/";
-            },},{id: "projects-multilab-replication-of-cognitive-dissonance",
-          title: 'Multilab replication of cognitive dissonance',
-          description: "Registered replication of the induced-compliance paradigm (2022-2024)",
-          section: "Projects",handler: () => {
-              window.location.href = "/en-us/projects/dissonance-replication/";
             },},{id: "projects-perceptual-dehumanization-of-veiled-women",
           title: 'Perceptual dehumanization of veiled women',
           description: "Face inversion paradigm (since 2025)",
@@ -453,6 +448,11 @@ ninja.data = [{
           description: "Revised Multicultural Ideology Scale (MCI-r), 2026",
           section: "Projects",handler: () => {
               window.location.href = "/en-us/projects/multiculturalism-scale/";
+            },},{id: "projects-réplication-multi-laboratoires-de-la-dissonance-cognitive",
+          title: 'Réplication multi-laboratoires de la dissonance cognitive',
+          description: "Réplication enregistrée du paradigme de compliance induite (2022-2024)",
+          section: "Projects",handler: () => {
+              window.location.href = "/en-us/projects/dissonance-replication/";
             },},{
         id: 'social-email',
         title: 'Send an email',
