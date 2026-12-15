@@ -15,7 +15,7 @@ const ninja = document.querySelector('ninja-keys');
 // add the home and posts menu items
 ninja.data = [{
     id: "nav-à-propos",
-    title: "à propos",
+    title: "À propos",
     section: "menu de navigation",
     handler: () => {
       window.location.href = "/";
