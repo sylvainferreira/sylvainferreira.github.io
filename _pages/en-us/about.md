@@ -1,7 +1,7 @@
 ---
 page_id: about
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: >
   Temporary teaching and research fellow (ATER) in social psychology<br>
