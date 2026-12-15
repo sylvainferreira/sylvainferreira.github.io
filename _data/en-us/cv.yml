@@ -41,7 +41,7 @@
 - title: Experience
   type: time_table
   contents:
-  - title: Doctoral research stay (In-Doc)
+  - title: Doctoral research stay (In-Doc funded)
     institution: Center of Social Psychology, University of Basel, Switzerland
     year: May 2026
     description:
@@ -142,25 +142,6 @@
   - year: '2023'
     items:
     - 'Ferreira, S., & Harrington, R. (22-24 May 2023). Psychologie expérimentale : Ses séances de thérapie [Oral presentation]. Pint of Science, Clermont-Ferrand, France.'
-- title: Research Projects Beyond the PhD
-  type: time_table
-  contents:
-  - title: Registered Replication Report
-    year: 2022 - 2024
-    description:
-    - Multilab replication of the induced-compliance paradigm of cognitive dissonance, supervised by David Vaidis (Université Toulouse Jean Jaurès) and Willem Sleegers (Tilburg University), involving 39 laboratories in 19 countries. I collected data for LAPSCO and contributed to data coding.
-  - title: Perceptual Dehumanization of Veiled Women
-    year: '2025'
-    description:
-    - Using the face inversion recognition paradigm, this project examines whether veiled women are more dehumanized than other women, and whether this effect is social in origin (the veil as a marker of membership in a religious minority) or perceptual (partial concealment of the face). In collaboration with Gaëlle Marinthe (Université Clermont Auvergne), Benoit Montalan (Université de Rouen), Alice Kasper and Pascaline Van Oost (UCLouvain).
-  - title: Futures Consciousness and Political Choice
-    year: '2026'
-    description:
-    - In collaboration with Fanny Lalot (University of Basel). This project examines how futures consciousness relates to ideological preferences linked to social hierarchy, and how it contributes to support for public policies and participation in collective action. Funded In-Doc research stay.
-  - title: French Validation of the Multiculturalism Scale
-    year: '2026'
-    description:
-    - French validation of the revised multiculturalism scale, with Serge Guimond and Armelle Nugier (Université Clermont Auvergne), as part of an international project coordinated by John Berry, Maria Stogianni, Dmitry Grigoryev and Saba Safdar. I led the design of the experimental protocol, the data collection and analysis, and the writing of the results section.
 - title: Software and Technical Skills
   type: nested_list
   contents:
@@ -189,6 +170,10 @@
     - Peer Community in Registered Report (PCI RR)
   - title: Volunteer, ADRIPS
     year: Since 2024
+    description:
+    - Co-manager of social media communications promoting the events organized by the association.
+  - title: Volunteer, AFR-PSYPOL
+    year: Since 2026
     description:
     - Co-manager of social media communications promoting the events organized by the association.
   - title: Elected PhD student representative, Graduate School LLSHS (ED 370)
