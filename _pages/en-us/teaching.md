@@ -2,7 +2,7 @@
 page_id: teaching
 layout: page
 permalink: /teaching/
-title: teaching
+title: Teaching
 description: Courses taught at Université Clermont Auvergne.
 nav: true
 nav_order: 5
