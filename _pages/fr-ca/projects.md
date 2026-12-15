@@ -3,10 +3,9 @@ page_id: projects
 layout: page
 title: projets
 permalink: /projects/
-description: Une collection de projets.
+description: Projets de recherche.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
 horizontal: false
 ---
 

@@ -5,7 +5,7 @@ permalink: /teaching/
 title: enseignement
 description: Enseignements à l'Université Clermont Auvergne.
 nav: true
-nav_order: 6
+nav_order: 5
 ---
 
 J'enseigne la psychologie à l'Université Clermont Auvergne depuis 2022, d'abord comme doctorant contractuel avec mission d'enseignement, puis, depuis 2025, comme attaché temporaire d'enseignement et de recherche (ATER). Sur ces quatre années, mes enseignements représentent 564 heures.

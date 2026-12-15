@@ -4,7 +4,7 @@ layout: page
 permalink: /repositories/
 title: dépôts
 description: Mes projets et dépôts GitHub.
-nav: true
+nav: false
 nav_order: 4
 ---
 

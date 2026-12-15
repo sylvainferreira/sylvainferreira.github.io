@@ -5,7 +5,7 @@ permalink: /teaching/
 title: teaching
 description: Courses taught at Université Clermont Auvergne.
 nav: true
-nav_order: 6
+nav_order: 5
 ---
 
 I have taught psychology at Université Clermont Auvergne since 2022, first as a doctoral student with teaching duties and then, since 2025, as a temporary teaching and research assistant (ATER). Over these four years, my teaching amounts to 564 hours.
