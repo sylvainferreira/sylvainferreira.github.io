@@ -3,12 +3,15 @@ page_id: about
 layout: about
 title: à propos
 permalink: /
-subtitle: Docteur en psychologie sociale. ATER à l'Université Clermont Auvergne.
+subtitle: >
+  ATER en psychologie sociale<br>
+  <a href="https://www.lapsco.fr/">LAPSCO</a>, Université Clermont Auvergne (UCA)<br>
+  <a href="mailto:sylvain.ferreira@uca.fr">sylvain.ferreira@uca.fr</a>
 
 profile:
   align: right
-  # image: prof_pic.jpg # à décommenter une fois votre photo ajoutée dans assets/img/
-  image_circular: false # recadre l'image en cercle si true
+  # image: prof_pic.jpg
+  image_circular: false 
   more_info: >
     <p>LAPSCO (UMR 6024, CNRS)</p>
     <p>Université Clermont Auvergne</p>
