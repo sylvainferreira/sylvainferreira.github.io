@@ -18,4 +18,8 @@ nav_order: 2
 
 {% bibliography %}
 
+<h2 class="bibliography">À paraître</h2>
+
+{% bibliography -f in_progress --group_by none %}
+
 </div>
